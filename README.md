@@ -27,6 +27,17 @@ Version control -	Git / GitHub Projects
  
  Phase 3 — Node.js/Express backend, MongoDB integration, FEFO matching engine ---->IN PROGRESS
 
+# Deployment
+
+MedShare can be deployed to Render using the included `render.yaml` Blueprint.
+
+1. Create a MongoDB Atlas cluster and database user, then copy the cluster connection string.
+2. In Render, choose **New → Blueprint** and connect this repository. Render will read `render.yaml` and ask for the `MONGODB_URI` value.
+3. Set `MONGODB_URI` to the Atlas connection string in Render. Make sure the Atlas Network Access rules allow connections from the Render service.
+4. Deploy the Blueprint. Render installs dependencies with `npm ci` and starts the app with `npm start`; use the Render-provided URL once the deployment is live.
+
+`MONGODB_URI` is required for the app to start. Keep database credentials in Render's environment variables—do not commit them to the repository. Render supplies `PORT` automatically.
+
 # Project structure
 - `views/` contains one Handlebars view per page. `views/layouts/main.handlebars` wraps every page, and `views/partials/` holds the shared navbar and footer.
 - `public/` contains static files served by Express: `style.css`, `js/` and `photos/`.
