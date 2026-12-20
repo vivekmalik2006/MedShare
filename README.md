@@ -25,7 +25,7 @@ Version control -	Git / GitHub Projects
  
  Phase 2 — JavaScript logic, DOM manipulation, event handling, form validation ----> DONE
  
- Phase 3 — Node.js/Express backend, MongoDB integration, FEFO matching engine ---->IN PROGRESS
+ Phase 3 — Node.js/Express backend, MongoDB integration, FEFO matching engine ----> DONE
 
 # Deployment
 
